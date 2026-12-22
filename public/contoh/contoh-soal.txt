@@ -1,0 +1,28 @@
+CONTOH SOAL PECAHAN
+
+1. Pada pecahan 1/8, angka 1 disebut …
+A. Penyebut
+B. Pembilang
+C. Pecahan desimal
+D. Pecahan biasa
+Kunci: B
+Pembahasan: Pembilang menunjukkan banyaknya bagian yang diambil.
+Level: C1
+
+2. Perhatikan gambar! Nilai pecahan pada gambar tersebut adalah …
+A. 1/7
+B. 1/5
+C. 6/7
+D. 1/6
+Kunci: D
+Pembahasan: Gambar pizza dibagi menjadi 6 bagian sama besar dan satu bagian diwarnai.
+Level: C2
+
+3. Pecahan yang nilainya paling besar adalah …
+A. 1/11
+B. 1/5
+C. 1/7
+D. 1/9
+Kunci: B
+Pembahasan: Semakin kecil penyebutnya, semakin besar nilainya.
+Level: C3
